@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*.swp
+*.swo
+*.tmp
+*.log
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+.readme
